@@ -6,7 +6,7 @@
   <link href="http://example.com/atom.xml" rel="self"/>
   
   <link href="http://example.com/"/>
-  <updated>2026-12-19T04:26:03.132Z</updated>
+  <updated>2026-12-19T04:26:29.194Z</updated>
   <id>http://example.com/</id>
   
   <author>
@@ -21,7 +21,7 @@
     <link href="http://example.com/2026/12/19/1219%E4%BA%AC%E4%B8%9C%E7%AE%97%E6%B3%95%E7%AC%94%E8%AF%95/"/>
     <id>http://example.com/2026/12/19/1219%E4%BA%AC%E4%B8%9C%E7%AE%97%E6%B3%95%E7%AC%94%E8%AF%95/</id>
     <published>2026-12-19T04:04:00.000Z</published>
-    <updated>2026-12-19T04:26:03.132Z</updated>
+    <updated>2026-12-19T04:26:29.194Z</updated>
     
     
     <summary type="html">Here&#39;s something encrypted, password is required to continue reading.</summary>
